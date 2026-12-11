@@ -14,8 +14,8 @@ Bagian ini merupakan pekerjaan rumah (PR) kodingan yang **belum ada di** **maste
     * [ ] Buat fungsi menggunakan `sklearn.model_selection.learning_curve` untuk model terbaik (LightGBM *Class Weight* dan XGBoost *Baseline*).
     * [ ] Plot perbandingan nilai *loss/error* atau *F1-score* antara data latih (*training score*) dan data validasi (*validation score*) terhadap penambahan ukuran data pelatihan (*training examples*).
     * [ ] Pastikan selisih (*gap*) antara kurva *training* dan *validation* stabil dan menyempit, membuktikan model tergeneralisasi dengan baik tanpa mengalami *overfitting*[86].
-* [ ] **Penyederhanaan dan Kurasi Output SHAP**
+* [x] **Penyederhanaan dan Kurasi Output SHAP**
   * *Kondisi saat ini:* Notebook menghasilkan terlalu banyak plot dependensi/scatter untuk setiap kombinasi fitur[65][66]. Dosen meminta grafik SHAP tidak terlalu banyak agar fokus dan mudah dibaca penguji[88].
   * **Tugas Koding:**
-    * [ ] Cukup pertahankan dan ekspor 1 *Beeswarm Summary Plot* global representatif untuk masing-masing model terbaik (LightGBM dan XGBoost)[63][64].
-    * [ ] Cukup pertahankan 1 contoh representatif *Waterfall Plot* lokal untuk kasus *True Positive* (TP) dan 1 untuk *False Negative* (FN)[67].
+    * [x] Cukup pertahankan dan ekspor 1 *Beeswarm Summary Plot* global representatif untuk masing-masing model terbaik (LightGBM dan XGBoost)[63][64].
+    * [x] Cukup pertahankan 1 contoh representatif *Waterfall Plot* lokal untuk kasus *True Positive* (TP) dan 1 untuk *False Negative* (FN)[67].

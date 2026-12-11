@@ -2050,19 +2050,13 @@
     2570,
     29217
   ],
+  "figure_files": [
+    "shap_figures/shap_beeswarm_xgboost.png",
+    "shap_figures/shap_beeswarm_lightgbm.png",
+    "shap_figures/shap_local_lightgbm_tp.png",
+    "shap_figures/shap_local_lightgbm_fn.png"
+  ],
   "local_examples": [
-    {
-      "model": "XGBoost",
-      "method": "Baseline",
-      "case": "TP",
-      "test_index": "7938"
-    },
-    {
-      "model": "XGBoost",
-      "method": "Baseline",
-      "case": "FN",
-      "test_index": "5378"
-    },
     {
       "model": "LightGBM",
       "method": "Class Weight",
@@ -2079,12 +2073,12 @@
   "model_output": "raw log-odds of Stunted",
   "feature_perturbation": "tree_path_dependent",
   "packages": {
-    "shap": "0.52.0",
+    "shap": "0.54.1",
     "xgboost": "3.4.1",
     "lightgbm": "4.7.0",
-    "numpy": "2.5.2",
-    "pandas": "3.0.5",
-    "scikit-learn": null
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1"
   },
   "model_sha256": {
     "XGBoost — Baseline": "88b9374601a8fa9b3b2f77048b05aa0a353e2ac8dd002e5b2ce6c4ab6872d0ea",
